@@ -1,22 +1,13 @@
 import {
   menuController
-} from "./chunk-XQNZ4ILK.js";
+} from "./chunk-HT3NF2EJ.js";
 import {
   getTimeGivenProgression
 } from "./chunk-34QX6F67.js";
 import {
-  iosTransitionAnimation
-} from "./chunk-PRX7I7H4.js";
-import {
-  mdTransitionAnimation
-} from "./chunk-PTHT4MW5.js";
-import {
-  getIonPageElement
-} from "./chunk-K6QNWMOI.js";
-import {
   IonicSafeString,
   setupConfig
-} from "./chunk-S7KFYDET.js";
+} from "./chunk-ERTVPZV5.js";
 import {
   actionSheetController,
   alertController,
@@ -25,29 +16,38 @@ import {
   pickerController,
   popoverController,
   toastController
-} from "./chunk-2F5VWBV7.js";
-import "./chunk-CRF3F24A.js";
+} from "./chunk-C5Q5FB7O.js";
+import "./chunk-6P7B3TBZ.js";
 import {
   openURL
 } from "./chunk-YHTFT7Q3.js";
 import {
-  createAnimation
-} from "./chunk-ZHXNYCNS.js";
-import {
   getPlatforms,
   initialize,
   isPlatform
-} from "./chunk-Q4DS4UFH.js";
-import "./chunk-IT4GQR2D.js";
+} from "./chunk-YJ7LHUBE.js";
 import {
   createGesture
 } from "./chunk-Z3OEOVFM.js";
 import "./chunk-QA2SYHF5.js";
-import "./chunk-5JFMZMBI.js";
+import "./chunk-H3EPPPGA.js";
+import {
+  iosTransitionAnimation
+} from "./chunk-63LXHXIO.js";
+import {
+  mdTransitionAnimation
+} from "./chunk-DRQZO3YQ.js";
+import {
+  getIonPageElement
+} from "./chunk-DZ5MUA3C.js";
+import {
+  createAnimation
+} from "./chunk-6FAUUSOR.js";
+import "./chunk-QRKQXHOS.js";
 import "./chunk-LCMILTBF.js";
 import {
   bootstrapLazy
-} from "./chunk-3H77HAOR.js";
+} from "./chunk-UMFJGTDO.js";
 import {
   AngularDelegate,
   Config,
@@ -72,27 +72,32 @@ import {
   provideComponentInputBinding,
   raf,
   setIonicClasses
-} from "./chunk-2K3D6L5S.js";
-import "./chunk-KEG26W2W.js";
+} from "./chunk-3C2ZBMSF.js";
+import "./chunk-RWQ6Z4M2.js";
+import "./chunk-VX3I4KIN.js";
+import "./chunk-RO4IAZ7J.js";
+import "./chunk-VGZ3Y7MJ.js";
 import "./chunk-TCEW23F2.js";
-import "./chunk-ZR6Q7TUJ.js";
+import "./chunk-URFTZN5C.js";
+import "./chunk-3B5L6JJ3.js";
+import "./chunk-WH2RCB7C.js";
 import {
   ActivatedRoute,
   Router
-} from "./chunk-SXUZIL5L.js";
-import "./chunk-PXL6BX2C.js";
+} from "./chunk-QRJ5UV7F.js";
+import "./chunk-5X4RA4HW.js";
 import {
   MaxValidator,
   MinValidator,
   NG_VALIDATORS,
   NG_VALUE_ACCESSOR
-} from "./chunk-M2TL4YQZ.js";
+} from "./chunk-G7R3WGGW.js";
 import {
   CommonModule,
   Location,
   NgIf,
   NgTemplateOutlet
-} from "./chunk-WZJ53ASN.js";
+} from "./chunk-NADQXWPD.js";
 import {
   APP_INITIALIZER,
   Attribute,
@@ -114,9 +119,7 @@ import {
   SkipSelf,
   ViewChild,
   ViewContainerRef,
-  __decorate,
   forwardRef,
-  fromEvent,
   inject,
   setClassMetadata,
   ɵɵInheritDefinitionFeature,
@@ -150,12 +153,14 @@ import {
   ɵɵrestoreView,
   ɵɵtemplate,
   ɵɵviewQuery
-} from "./chunk-2FX4D6HG.js";
-import "./chunk-7IOJGTFU.js";
-import "./chunk-PRKPYJBM.js";
-import "./chunk-VGZ3Y7MJ.js";
-import "./chunk-WH2RCB7C.js";
-import "./chunk-3B5L6JJ3.js";
+} from "./chunk-EFOQU6TS.js";
+import {
+  fromEvent
+} from "./chunk-576P5TAG.js";
+import "./chunk-UQGLAMHP.js";
+import {
+  __decorate
+} from "./chunk-2K3BB2X3.js";
 import {
   __async,
   __objRest,
